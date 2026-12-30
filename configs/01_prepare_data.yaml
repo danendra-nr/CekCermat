@@ -1,0 +1,18 @@
+# Stage 01 - Data Cleaning, Deduplication, and Balanced Sampling
+seed: 42
+
+data:
+  input:
+    turnbackhoax: data/Cleaned/dataset_turnbackhoax_10_cleaned.xlsx
+    cnn: data/Cleaned/dataset_cnn_10k_cleaned.xlsx
+    kompas: data/Cleaned/dataset_kompas_4k_cleaned.xlsx
+    tempo: data/Cleaned/dataset_tempo_6k_cleaned.xlsx
+  output_dir: data/processed
+  balanced_csv: data/processed/dataset_balanced.csv
+  imbalanced_csv: data/processed/dataset_imbalanced.csv
+
+filter:
+  hoax_category_column: politik
+  hoax_category_value: 1
+  min_raw_length: 15
+  min_cleaned_length: 5

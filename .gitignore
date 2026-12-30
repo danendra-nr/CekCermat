@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data (large raw/cleaned datasets kept locally; see data/README.md)
+data/RAW/
+data/Cleaned/
+data/Summarized/
+data/processed/*.csv
+
+# Secrets / Environment variables
+.env
+.env.local
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Temporary / Logs
+*.log
+*.bak
+
+# Local academic / coursework documents (kept locally, excluded from public portfolio repo)
+docs/Proposal_Produk_DM_CekCermat.docx
+docs/Dokumentasi_Produk_dan_Eksperimen_CekCermat.pdf
+docs/referensi/
+outputs/feature_a_nb/LAPORAN_EKSPERIMEN_FITUR_A.md
